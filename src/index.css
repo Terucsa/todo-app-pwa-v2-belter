@@ -1,0 +1,21 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+@theme {
+    --color-primary: #e8c547;
+    --color-primary-content: #0f0f0f;
+    --color-secondary: #7a7570;
+    --color-neutral: #1a1a1a;
+    --color-neutral-content: #f0ece4;
+    --color-base-100: #0f0f0f;
+    --color-base-200: #1a1a1a;
+    --color-base-300: #252525;
+    --color-base-content: #f0ece4;
+    --font-sans: 'DM Sans', sans-serif;
+    --font-mono: 'DM Mono', monospace;
+}
+
+body {
+    margin: 0;
+}
+
